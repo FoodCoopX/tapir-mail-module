@@ -1,3 +1,8 @@
+# This repo is archived
+
+This mail module was only used in [Tapir](https://github.com/FoodCoopX/wirgarten-tapir) so it made more sense for us to have the code directly in Tapir rather than as a separate package. 
+Feel free to use it as reference, but all future updates will be on the Tapir side.
+
 # tapir-mail-module
 
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
